@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+header ul li{
+  @apply px-5;
+}
+.bg-primary{
+  background: rgb(11, 11, 11);
+}
+.mobile-nav{
+  @apply fixed top-10 left-0  bg-gray-600 h-1/4 w-full;
+}
+.mobile-nav li{
+  @apply w-full h-full text-center border-b-2;
+}
